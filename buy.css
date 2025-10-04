@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1440px;
+  margin: auto;
+}
+.link {
+  text-decoration: none;
+  color: white;
+  border-radius: 35px;
+  padding: 20px 20px;
+  text-align: center;
+  margin: auto;
+  background: radial-gradient(blue, black);
+}
+.vernagir {
+  font-size: 60px;
+  background: linear-gradient(white, blue, black);
+  background-clip: text;
+  color: transparent;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  text-align: center;
+}
+body {
+background-color: black;
+
+}
+.boxcard h2 {
+  color: white;
+  text-align: center;
+}
+.boxcard p {
+  color: white;
+  text-align: center;
+}
+.boxcard img {
+  width: 500px;
+  height: 500px;
+}
+.boxcard {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+  row-gap: 20px;
+  flex-wrap: wrap;
+  transition: all 5s linear;
+
+  margin: auto;
+}
+.card1 {
+  max-width: 600px;
+  width: 100%;
+  border-radius: 35px;
+  border: 5px solid;
+  box-shadow: 0 0 30px white;
+  display: flex;
+  row-gap: 20px;
+  padding: 20px 40px;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow: hidden;
+}
+.card1:hover {
+  transform: translateY(20px);
+ 
+}
+
+.card1 p{
+    box-shadow: 0 0 20px white;
+}
+.card1 p:hover{
+    transform:scale(1.1) ;
+   
+}
+.imagebox:hover{
+  transform: rotate(5deg)
+
+}
